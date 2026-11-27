@@ -1,0 +1,70 @@
+% Content shared by both CVs: header, papers and education.
+% Each CV decides which papers to show and what summary each one gets.
+
+% --- Header -----------------------------------------------------------------
+\name{Mahdi}{Kallel}
+\address{W\"urzburg, Germany}{}{}
+\email{mahdi.kallel@uni-wuerzburg.de}
+\homepage{kallel-mahdi.github.io}
+\social[github]{kallel-mahdi}
+\extrainfo{\googlescholarsocialsymbol\href{https://scholar.google.com/citations?user=Bt0FV_AAAAAJ}{Google Scholar}}
+
+% --- Papers -----------------------------------------------------------------
+% Usage: \PaperSpectral{one-line summary}   (an empty {} prints no summary)
+\newcommand{\PaperSpectral}[1]{\paper{2026}
+  {\me, Nour Jamoussi, Johannes T\"olle, Marios Kountouris, Carlo D'Eramo}
+  {The Spectral Anatomy of Plasticity Loss}
+  {https://openreview.net/forum?id=Kgz0zlJVS6}
+  {NeurIPS 2026 Workshop}
+  {#1}}
+
+\newcommand{\PaperRIC}[1]{\paper[https://github.com/kallel-mahdi/ric]{2026}
+  {\me, Johannes T\"olle, Ahmed Hendawy, Carlo D'Eramo}
+  {Do Not Imitate, Reinforce}
+  {https://arxiv.org/abs/2604.22110}
+  {TMLR 2026}
+  {#1}}
+
+\newcommand{\PaperPPOPlus}[1]{\paper[https://github.com/kallel-mahdi/PPO-Plus]{2026}
+  {\me, Jose-Luis Holgado-Alvarez, Samuele Tosatto, Carlo D'Eramo}
+  {PPO+: Enhancing Proximal Policy Optimization}
+  {https://rlj.cs.umass.edu/2026/papers/Paper8.html}
+  {RLC 2026}
+  {#1}}
+
+\newcommand{\PaperMINTO}[1]{\paper{2026}
+  {Ahmed Hendawy, Henrik Metternich, Th\'eo Vincent, \me, Jan Peters, Carlo D'Eramo}
+  {Use the Online Network If You Can: Towards Fast and Stable Reinforcement Learning}
+  {https://arxiv.org/abs/2510.02590}
+  {ICLR 2026}
+  {#1}}
+
+\newcommand{\PaperABS}[1]{\paper[https://github.com/kallel-mahdi/abs]{2024}
+  {\me, Debabrota Basu, Riad Akrour, Carlo D'Eramo}
+  {Augmented Bayesian Policy Search}
+  {https://proceedings.iclr.cc/paper_files/paper/2024/hash/7eca17ef54789b0663cab421f2e9dbf5-Abstract-Conference.html}
+  {ICLR 2024}
+  {#1}}
+
+\newcommand{\PaperCyclicity}[1]{\paper{2024}
+  {Oliver J\"arnefelt, \me, Carlo D'Eramo}
+  {Cyclicity-Regularized Coordination Graphs}
+  {https://rlj.cs.umass.edu/2024/papers/RLJ_RLC_2024_40.pdf}
+  {RLC 2024}
+  {#1}}
+
+% --- Education --------------------------------------------------------------
+% \degreewithcoursework prints a degree with its coursework; a CV can hide all
+% coursework with \showcourseworkfalse.
+\newif\ifshowcoursework \showcourseworktrue
+\newcommand{\degreewithcoursework}[5]{%
+  \ifshowcoursework\degree{#1}{#2}{#3}{#4}{Coursework: #5}\else\degree{#1}{#2}{#3}{#4}{}\fi}
+\newcommand{\EducationEntries}{%
+  \degree{2023--2027}{PhD, Reinforcement Learning}{University of W\"urzburg}{Germany}
+    {Expected April 2027. Supervisor: Prof.~Carlo D'Eramo.\newline
+     Teaching: Introduction to Machine Learning; Introduction to Reinforcement Learning.}
+  \degreewithcoursework{2021--2022}{MSc, Optimization}{Universit\'e Paris-Saclay}{France}
+    {Convex analysis, dynamic programming, stochastic optimization.}
+  \degreewithcoursework{2020--2021}{MSc, Mathematics, Vision, Learning (MVA)}{ENS Paris-Saclay}{France}
+    {Reinforcement learning, convex optimization, kernel methods, deep learning.}
+  \degree{2018--2020}{BSc, Data Science}{T\'el\'ecom Paris / EURECOM}{France}{}}

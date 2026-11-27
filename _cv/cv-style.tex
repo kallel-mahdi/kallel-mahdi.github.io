@@ -1,0 +1,75 @@
+% Shared layout and building blocks for both CVs (moderncv, classic style).
+% Load with \input{cv-style} right after \documentclass.
+\usepackage{lmodern}
+\moderncvcolor{blue}
+\moderncvstyle[nosymbols]{classic}
+\moderncvicons{awesome}
+\usepackage[scale=0.84]{geometry}
+\setlength{\hintscolumnwidth}{2.7cm}
+\setlength{\footskip}{45pt}
+\usepackage[english]{babel}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{amsmath}
+\usepackage{needspace}
+\usepackage{environ}
+\pagenumbering{arabic}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true, urlcolor=color1}
+\colorlet{sectioncolor}{color1}
+\colorlet{bodyrulecolor}{color1}
+\colorlet{firstnamecolor}{color0}
+\colorlet{lastnamecolor}{color0}
+\colorlet{titlecolor}{color2}
+\renewcommand*{\namefont}{\fontsize{22}{25}\mdseries\upshape}
+\renewcommand*{\titlefont}{\normalsize\bfseries\upshape}
+\renewcommand*{\sectionfont}{\large\mdseries\upshape}
+
+% ---------------------------------------------------------------------------
+% Building blocks
+%
+%   \cvsection[lines]{Title}
+%       A section that starts on a new page unless `lines' lines (default 8)
+%       still fit, so a heading is never left alone at the bottom of a page.
+%
+%   \begin{role}{dates}{job title}{organisation}{place}
+%     \item what you did
+%   \end{role}
+%       A job or position with one or more bullets.
+%
+%   \degree{dates}{degree}{school}{place}{details}
+%       An education entry; `details' may be empty.
+%
+%   \paper[code url]{year}{authors}{title}{url}{venue}{summary}
+%       A publication; the code url and `summary' may be omitted/empty. Write your own name as \me.
+% ---------------------------------------------------------------------------
+\newcommand{\me}{\textbf{Mahdi Kallel}}
+
+\newcommand{\cvsection}[2][8]{\needspace{#1\baselineskip}\section{#2}}
+
+\NewEnviron{role}[4]{%
+  \cventry{#1}{#2}{#3}{#4}{}{%
+    \begin{itemize}[leftmargin=1.3em,itemsep=2pt,topsep=2pt]\BODY\end{itemize}}}
+
+\newcommand{\degree}[5]{\cventry{#1}{#2}{#3}{#4}{}{#5}}
+
+% Label printed before each paper summary; a CV can set it, e.g.
+%   \renewcommand{\summarylabel}{\textbf{Summary:} }
+\newcommand{\summarylabel}{}
+
+% Paper layout: authors first (academic, default) or title first (\titlefirsttrue).
+\newif\iftitlefirst
+
+% Title-first layout, as on recent research CVs:
+%   Title (Venue)  [Paper] [Code]
+%   Authors
+%   Summary
+\newcommand{\paperlinks}[2]{%
+  \href{#1}{[Paper]}\if\relax\detokenize{#2}\relax\else\ \href{#2}{[Code]}\fi}
+
+\newcommand{\paper}[7][]{%
+  \needspace{5\baselineskip}%
+  \cvitem{#2}{\raggedright
+    \iftitlefirst \textbf{#4} \emph{(#6)}\quad\paperlinks{#5}{#1}\newline {\small\color{color2}#3}%
+    \else #3. \href{#5}{\textbf{#4}}. \emph{#6}.\fi
+    \if\relax\detokenize{#7}\relax\else\newline{\small\summarylabel #7}\fi}}
