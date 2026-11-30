@@ -19,17 +19,17 @@ cv:
     # Selected first-author papers; the full list is on /publications/.
     # The site template shows the venue from `publisher`, the PDF from `journal`.
     Publications:
-      - title: The Spectral Anatomy of Plasticity Loss
+      - title: A Spectral Perspective on Catastrophic Forgetting
         authors:
           - "**Mahdi Kallel**"
           - Nour Jamoussi
           - Johannes Tölle
           - Marios Kountouris
           - Carlo D'Eramo
-        journal: NeurIPS 2026 Workshop
-        publisher: NeurIPS 2026 Workshop
+        journal: Under review
+        publisher: Under review
         date: 2026
-        url: https://openreview.net/forum?id=Kgz0zlJVS6
+        url: https://kallel-mahdi.github.io/assets/pdf/spectral-forgetting.pdf
         summary: "Using random matrix theory, we separate the learned structure of each weight matrix (its spectral edge) from the random bulk and track it during training. We find that information is concentrated in this edge, and that later tasks push their updates into this same location, overwriting it and causing catastrophic forgetting. Protecting the spectral edges built by previous tasks causally slows down forgetting."
 
       - title: "Do Not Imitate, Reinforce"

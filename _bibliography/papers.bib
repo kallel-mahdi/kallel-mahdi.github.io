@@ -16,6 +16,19 @@
   selected = {true},
 }
 
+@article{kallel2026forgetting,
+  preview = {spectral-forgetting.png},
+  abbr = {Preprint},
+  title = {A Spectral Perspective on Catastrophic Forgetting},
+  author = {Kallel, Mahdi and Jamoussi, Nour and T{\"o}lle, Johannes and Kountouris, Marios and D'Eramo, Carlo},
+  journal = {Under review at Transactions on Machine Learning Research},
+  year = {2026},
+  pdf = {spectral-forgetting.pdf},
+  abstract = {Neural networks trained on a sequence of tasks can learn each new one well, yet their performance often drops on previously learned tasks. This phenomenon, known as catastrophic forgetting, has been studied extensively, but it remains unclear where earlier learning is stored in a network's weight matrices and why later training disrupts it. To locate this interference in the weights, we use the Marchenko--Pastur law from random matrix theory to establish a reference range for the singular values of each weight matrix. We call the directions whose singular values lie outside this range the spectral edge. Across control, vision, and language tasks, undoing weight changes that involve the edge raises loss on the newly learned task and partly restores performance on earlier ones, more so than undoing rank-matched bulk-involving changes. Moreover, we show that many of the edge modes formed during earlier tasks remain in the edge across subsequent task endpoints. Although the majority of singular directions remain in the bulk, a new task's inputs and errors project strongly onto the inherited upper edge, even before training on that task begins. We find that subsequent weight changes are disproportionately concentrated in the inherited upper edge. Protecting the spectral edge reduces forgetting more than protecting an equal number of bulk directions, while still allowing new tasks to be learned in our continual learning tests. Memory and new learning thus draw disproportionately on the same spectral edge.},
+  bibtex_show = {true},
+  selected = {true},
+}
+
 @inproceedings{kallel2026spectral,
   preview = {spectral-spectrum.png},
   abbr = {NeurIPS-W},
@@ -27,7 +40,6 @@
   html = {https://openreview.net/forum?id=Kgz0zlJVS6},
   pdf = {https://openreview.net/pdf?id=Kgz0zlJVS6},
   bibtex_show = {true},
-  selected = {true},
 }
 
 @article{kallel2026ppoplus,
