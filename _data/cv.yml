@@ -2,7 +2,7 @@
 # RenderCV rejects unknown keys at the `cv` level, so the headline lives in `headline` and the profile in its own section.
 cv:
   name: Mahdi Kallel
-  headline: PhD Candidate | Machine Learning Researcher
+  headline: PhD Candidate | Reinforcement Learning Researcher
   location: Würzburg, Germany
   email: mahdi.kallel@uni-wuerzburg.de
   website: https://kallel-mahdi.github.io
@@ -14,7 +14,7 @@ cv:
 
   sections:
     Profile:
-      - bullet: "I am a final-year PhD candidate at the University of Würzburg, advised by Prof. Carlo D'Eramo. I began my PhD developing policy search and policy optimization algorithms, and this work led me to ask how the networks inside these algorithms learn. My research now focuses on understanding the learning dynamics of neural networks to design better training methods. In particular, I study memory and plasticity in continual learning, and how these dynamics differ between reinforcement and supervised learning."
+      - bullet: "I am a final-year PhD candidate at the University of Würzburg, advised by Prof. Carlo D'Eramo. I began my PhD designing **reinforcement learning** algorithms for policy search and optimization, which led me to study how the networks inside them learn. My research now focuses on understanding the **representation learning** dynamics of neural networks and turning these insights into more principled training methods. In particular, I study memory and plasticity in **continual learning**, and how these dynamics differ between reinforcement and supervised learning."
 
     # Selected first-author papers; the full list is on /publications/.
     # The site template shows the venue from `publisher`, the PDF from `journal`.
