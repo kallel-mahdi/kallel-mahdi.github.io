@@ -21,7 +21,7 @@ links: # icon: any Font Awesome / Academicons class
 
 hook: The question the paper answers, in one line; put its key phrase in **bold**.
 
-hero: # the paper's signature figure or GIF, shown large under the hook
+hero: # the paper's signature figure, GIF or .mp4 (click to play; add `poster:` for its cover image), shown large under the hook
   src: papers/SLUG/hero.gif
   caption: What the reader is looking at.
   width: # optional max width, e.g. 520px for a portrait GIF (default: the text column)

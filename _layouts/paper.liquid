@@ -47,7 +47,12 @@ layout: default
 
   {% if page.hero %}
     <figure class="paper-hero"{% if page.hero.width %} style="max-width: {{ page.hero.width }}"{% endif %}>
-      <img src="{{ page.hero.src | prepend: '/assets/img/' | relative_url }}" alt="{{ page.hero.caption | strip_html | default: page.title }}">
+      {% assign hero_ext = page.hero.src | split: '.' | last | downcase %}
+      {% if hero_ext == 'mp4' or hero_ext == 'webm' %}
+        <video src="{{ page.hero.src | prepend: '/assets/img/' | relative_url }}" controls playsinline preload="metadata"{% if page.hero.poster %} poster="{{ page.hero.poster | prepend: '/assets/img/' | relative_url }}"{% endif %}></video>
+      {% else %}
+        <img src="{{ page.hero.src | prepend: '/assets/img/' | relative_url }}" alt="{{ page.hero.caption | strip_html | default: page.title }}">
+      {% endif %}
       {% if page.hero.caption %}<figcaption>{{ page.hero.caption | markdownify | remove: '<p>' | remove: '</p>' }}</figcaption>{% endif %}
     </figure>
   {% endif %}

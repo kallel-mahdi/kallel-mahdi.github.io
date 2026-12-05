@@ -118,7 +118,8 @@
   margin: 2.5rem auto 0;
   text-align: center;
 
-  img {
+  img,
+  video {
     @include card-surface;
     width: 100%;
     background: var(--global-figure-bg);
@@ -216,6 +217,21 @@
 
 .stepper-panel h3 {
   font-size: 1.15rem;
+}
+
+// Step figures share one height whatever their aspect, so switching steps does not resize the card.
+.stepper-panel .paper-figure img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: 260px;
+  margin: 0 auto;
+  object-fit: contain;
+
+  @media (max-width: 576px) {
+    width: 100%;
+    height: auto;
+  }
 }
 
 .stepper-eq {
@@ -341,6 +357,27 @@
 
   .is-wide {
     grid-column: 1 / -1;
+  }
+
+  /* A half-width figure left alone on its row: its caption beside it, as a minipage. */
+  .is-wide + .paper-figure:not(.is-wide):last-child {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 1.25rem;
+    align-items: center;
+
+    figcaption {
+      margin-top: 0;
+    }
+
+    @media (max-width: 576px) {
+      display: block;
+
+      figcaption {
+        margin-top: 0.5rem;
+      }
+    }
   }
 }
 

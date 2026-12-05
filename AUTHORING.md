@@ -91,7 +91,7 @@ Everything on the page comes from front matter; `_templates/paper.md` documents 
 | --- | --- |
 | `venue`, `title`, `subtitle`, `authors` (`me: true` bolds a name, `affil` indexes `affiliations`), `links` | Header |
 | `hook` | One-line question under the header |
-| `hero` | `{ src, caption, width }`: the signature figure or GIF, shown large under the hook; `width` caps a portrait image |
+| `hero` | `{ src, caption, width, poster }`: the signature figure, GIF or video (`.mp4`, see below), shown large under the hook; `width` caps a portrait image |
 | `tldr` | TL;DR paragraph |
 | page body | Free markdown after the TL;DR; built-ins such as `tabs` or `images.compare` work here |
 | `method.steps[]` (`title`, `text`, `eq`, `image`, `caption`) | Step-through explanation |
@@ -113,6 +113,10 @@ pdftocairo -png -singlefile -scale-to-x 1600 -scale-to-y -1 figure.pdf assets/im
 
 The build generates resized copies of PNG and JPEG images (`imagemagick` in `_config.yml`); GIFs are served as they
 are, so keep them small.
+
+**Video hero.** A `hero.src` ending in `.mp4` plays on click with sound; `hero.poster` sets its cover image. Remux
+it with `ffmpeg -i in.mp4 -c copy -movflags +faststart out.mp4` so it starts before fully loading. Avoid the theme's
+`video.liquid` for captioned videos: it writes `<video ... />`, which hides the caption inside the video element.
 
 ## Custom code
 

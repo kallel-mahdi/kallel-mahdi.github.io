@@ -29,7 +29,7 @@ cv:
         journal: Under review
         publisher: Under review
         date: 2026
-        url: https://kallel-mahdi.github.io/assets/pdf/spectral-forgetting.pdf
+        url: https://arxiv.org/abs/2611.38717
         summary: "Using random matrix theory, we separate the learned structure of each weight matrix (its spectral edge) from the random bulk and track it during training. We find that information is concentrated in this edge, and that later tasks push their updates into this same location, overwriting it and causing catastrophic forgetting. Protecting the spectral edges built by previous tasks causally slows down forgetting."
 
       - title: "Do Not Imitate, Reinforce"
