@@ -55,8 +55,8 @@ ninja.data = [{
           section: "News",},{id: "news-do-not-imitate-reinforce-ric-was-presented-as-a-poster-at-ewrl-2026-in-lille",
           title: 'Do Not Imitate, Reinforce (RIC) was presented as a poster at EWRL 2026...',
           description: "",
-          section: "News",},{id: "news-the-spectral-anatomy-of-plasticity-loss-https-openreview-net-forum-id-kgz0zljvs6-will-appear-at-the-axiom-workshop-at-neurips-2026-in-paris-december-13",
-          title: '[The Spectral Anatomy of Plasticity Loss](https://openreview.net/forum?id=Kgz0zlJVS6) will appear at the AXIOM workshop at...',
+          section: "News",},{id: "news-a-spectral-perspective-on-catastrophic-forgetting-39-papers-spectral-forgetting-39-relative-url-is-out-with-a-narrated-video-walkthrough-an-early-version-appears-at-the-axiom-workshop-at-neurips-2026-in-paris-on-december-13",
+          title: '[A Spectral Perspective on Catastrophic Forgetting]({{ &amp;#39;/papers/spectral-forgetting/&amp;#39; | relative_url }}) is out, with...',
           description: "",
           section: "News",},{id: "projects-augmented-bayesian-policy-search",
           title: 'Augmented Bayesian Policy Search',
@@ -68,6 +68,11 @@ ninja.data = [{
           description: "Reinforced Iterative Classification (RIC) trains a classifier with reinforcement learning instead of cross-entropy. It refines its prediction step by step and achieves a better balance of accuracy and calibration than supervised training.",
           section: "Projects",handler: () => {
               window.location.href = "/papers/ric/";
+            },},{id: "projects-a-spectral-perspective-on-catastrophic-forgetting",
+          title: 'A Spectral Perspective on Catastrophic Forgetting',
+          description: "Changes involving the spectral edge of each weight matrix contribute disproportionately to both the learning of new tasks and the forgetting of earlier ones, and later learning lands in the same edge.",
+          section: "Projects",handler: () => {
+              window.location.href = "/papers/spectral-forgetting/";
             },},{
         id: 'social-cv',
         title: 'CV',
