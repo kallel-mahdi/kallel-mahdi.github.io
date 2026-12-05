@@ -23,7 +23,7 @@ latest_posts:
   limit: 3
 ---
 
-I am a final-year PhD candidate at the University of Würzburg, advised by Prof. Carlo D'Eramo. I began my PhD designing reinforcement learning algorithms for [policy search]({{ '/papers/abs/' | relative_url }}) and [optimization](https://rlj.cs.umass.edu/2026/papers/Paper8.pdf), which led me to study how the networks inside them learn. My research now focuses on understanding the representation learning dynamics of neural networks and turning these insights into more principled training methods. In particular, I work on [memory and plasticity]({{ '/papers/spectral-forgetting/' | relative_url }}) in continual learning, and [how these dynamics differ between reinforcement and supervised learning]({{ '/papers/ric/' | relative_url }}).
+I am a final-year PhD candidate at the University of Würzburg, advised by Prof. Carlo D'Eramo. I began my PhD designing reinforcement learning algorithms for [policy search]({{ '/papers/abs/' | relative_url }}) and [optimization]({{ '/papers/ppoplus/' | relative_url }}), which led me to study how the networks inside them learn. My research now focuses on understanding the representation learning dynamics of neural networks and turning these insights into more principled training methods. In particular, I work on [memory and plasticity]({{ '/papers/spectral-forgetting/' | relative_url }}) in continual learning, and [how these dynamics differ between reinforcement and supervised learning]({{ '/papers/ric/' | relative_url }}).
 
 Before my PhD, I interned in the Scool team at Inria Lille and studied at ENS Paris-Saclay (MVA) and Télécom Paris.
 

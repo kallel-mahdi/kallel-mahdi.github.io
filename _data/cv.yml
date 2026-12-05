@@ -41,7 +41,7 @@ cv:
         journal: TMLR 2026
         publisher: TMLR 2026
         date: 2026
-        url: https://arxiv.org/abs/2604.22110
+        url: https://kallel-mahdi.github.io/papers/ric/
         summary: "We recast classification as a reinforcement learning problem where a recurrent actor is rewarded for refining its prediction step by step. In contrast, supervised learning forces the model to imitate the data distribution. Our approach leads to different learning dynamics compared to supervised learning where underfitting becomes the problem rather than overfitting. The resulting models strike a better balance between accuracy and calibration."
 
       - title: "PPO+: Enhancing Proximal Policy Optimization"
@@ -53,7 +53,7 @@ cv:
         journal: RLC 2026
         publisher: RLC 2026
         date: 2026
-        url: https://rlj.cs.umass.edu/2026/papers/Paper8.html
+        url: https://kallel-mahdi.github.io/papers/ppoplus/
         summary: "We demonstrate that the critic is the bottleneck for PPO since, trained on scarce on-policy data, it underfits and provides poor advantage estimates. Counterintuitively, training the critic on an off-policy replay buffer, while the actor stays on-policy, yields a better critic for on-policy learning. The resulting algorithm is free of PPO's stabilization tricks and closes the gap to off-policy methods in many domains."
 
       - title: Augmented Bayesian Policy Search
@@ -65,7 +65,7 @@ cv:
         journal: ICLR 2024
         publisher: ICLR 2024
         date: 2024
-        url: https://proceedings.iclr.cc/paper_files/paper/2024/hash/7eca17ef54789b0663cab421f2e9dbf5-Abstract-Conference.html
+        url: https://kallel-mahdi.github.io/papers/abs/
         summary: "We build a principled prior for Bayesian optimization when the underlying problem is an MDP. Through the performance difference lemma, the prior integrates a learned Q-function, blurring the line between parameter based and action based exploration. Our algorithm scales to high-dimensional problems and sets the state of the art in sample efficiency for BO in RL."
 
     Experience:
